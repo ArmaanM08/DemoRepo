@@ -1,2 +1,2 @@
 Hii this is a Demo for merge conflicts.
-Hello.
+Byee
